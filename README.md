@@ -61,7 +61,7 @@ State of 2021.
 | RepRapFirmware            | Yes        | Unknown             |   Yes        | Yes - improvements                |
 
 * The communication between LaserWeb and Smoothieware (v1) is not optimal, therefore the performance on rasterengraving is choking you with stuttering moves: This is a known issue.
-For better raster performance with LPC based boards like Smoothieboard v1, Cohesion3d, MKS SBase, Azteeg you can try switching to grbl-LPC.
+For better raster performance with LPC based boards like Smoothieboard v1, Cohesion3d, MKS SBase, Azteeg you can try switching to  [grbl-LPC](https://github.com/cprezzi/grbl-LPC/releases).
 
 ## Wishlist
 
