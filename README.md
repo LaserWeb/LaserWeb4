@@ -45,6 +45,7 @@ Please only report confirmed bugs on the git [Issues tab](https://github.com/Las
 ## Supported firmwares
 
 Note: Ever changing. See the Issues tab above for details.
+State of 2021.
 
 | Firmware                  | Supported  | Raster Performance  | CNC Support  |Pull Requests Accepted             |
 | ------------------------- |------------|:-------------------:|:------------:|:---------------------------------:|
@@ -52,14 +53,15 @@ Note: Ever changing. See the Issues tab above for details.
 | Grbl-Mega (ATmega2560)    | Yes        | Good                |   Great      | Yes - improvements                |
 | Grbl-LPC (LPC176x)        | Yes        | Great               |   Great      | Yes - improvements                |
 | Grbl_ESP32 (ESP32)        | Yes        | Great               |   Great      | Yes - improvements                |
-| Smoothieware              | Yes *      | Okayish             |   Okayish    | Yes - improvements                |
+| Smoothieware v1           | Yes *      | Okayish             |   Okayish    | Yes - improvements                |
 | TinyG                     | Yes        | Unknown             |   Good       | Yes - improvements                |
 | Marlin                    | Yes        | Unknown             |   No         | Yes - improvements                | 
 | MarlinKimbra              | Yes        | Unknown             |   No         | Yes - improvements                | 
 | Repetier                  | Yes        | Unknown             |   No         | Yes - improvements                |
 | RepRapFirmware            | Yes        | Unknown             |   Yes        | Yes - improvements                |
 
-* If fast raster engraving is important for you, we recommend replacing Smoothieware with grbl-LPC (https://github.com/cprezzi/grbl-LPC) which also runs on the LPC1769 based boards and performs much faster for laser raster applications.
+* The communication between LaserWeb and Smoothieware (v1) is not optimal, therefore the performance on rasterengraving is choking you with stuttering moves: This is a known issue.
+For better raster performance with LPC based boards like Smoothieboard v1, Cohesion3d, MKS SBase, Azteeg you can try switching to grbl-LPC.
 
 ## Wishlist
 
